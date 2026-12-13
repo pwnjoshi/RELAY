@@ -31,11 +31,16 @@ export async function proxy(request: NextRequest) {
     } catch {}
   }
 
-  // 2. Strict Route Protection for Dashboard and Console routes
+  // 2. Pre-Launch Coming Soon Mode: Authentication & Console Routes paused
   const isProtected = PROTECTED_PREFIXES.some(
     (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
   );
 
+  if (isProtected || pathname === "/login") {
+    return NextResponse.redirect(new URL("/", request.url));
+  }
+
+  /* Login Authentication & JWT Route Protection commented out for Coming Soon pre-launch
   if (isProtected) {
     const accessToken = request.cookies.get("relay_access_token")?.value;
     const refreshToken = request.cookies.get("relay_refresh_token")?.value;
@@ -73,6 +78,7 @@ export async function proxy(request: NextRequest) {
       return NextResponse.redirect(loginUrl);
     }
   }
+  */
 
   // 3. Inject Production Security Headers (Helmet Equivalent)
   response.headers.set("X-Frame-Options", "DENY");

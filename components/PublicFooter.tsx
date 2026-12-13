@@ -28,9 +28,9 @@ export function PublicFooter() {
           </p>
 
           <div className="pt-2">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#16A34A]/10 border border-[#16A34A]/20 text-[#16A34A] text-[11px] font-mono font-medium">
-              <span className="w-2 h-2 rounded-full bg-[#16A34A] animate-pulse" />
-              <span>All Telephony Trunks Operational (99.99%)</span>
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#1B9A9C]/10 border border-[#1B9A9C]/20 text-[#1B9A9C] dark:text-[#2EC4C0] text-[11px] font-mono font-medium">
+              <span className="w-2 h-2 rounded-full bg-[#1B9A9C] dark:bg-[#2EC4C0] animate-pulse" />
+              <span>Coming Soon</span>
             </div>
           </div>
         </div>
@@ -70,9 +70,8 @@ export function PublicFooter() {
           </span>
           <ul className="space-y-2 text-xs text-[#5B6B82] dark:text-[#94A3B8]">
             <li><Link href="/docs" className="hover:text-[#0B1930] dark:hover:text-white transition-colors">API Reference</Link></li>
-            <li><Link href="/diagnostics" className="hover:text-[#0B1930] dark:hover:text-white transition-colors">Live Webhook Inspector</Link></li>
             <li><Link href="/about" className="hover:text-[#0B1930] dark:hover:text-white transition-colors">About Relay</Link></li>
-            <li><Link href="/login" className="hover:text-[#0B1930] dark:hover:text-white transition-colors">Console Sign In</Link></li>
+            {/* Console Sign In & Live Webhook Inspector hidden while auth is paused */}
             <li>
               <a
                 href="https://docs.heycall-e.com"

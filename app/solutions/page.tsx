@@ -226,10 +226,10 @@ export default function SolutionsPage() {
                 </div>
               </div>
               <Link
-                href="/login"
+                href="/how-it-works"
                 className="px-5 py-2.5 rounded-xl bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#15294A] text-white font-semibold text-xs shadow-xs transition-colors flex-shrink-0"
               >
-                Sign In to Console &rarr;
+                Coming Soon &bull; View Architecture &rarr;
               </Link>
             </div>
           </div>

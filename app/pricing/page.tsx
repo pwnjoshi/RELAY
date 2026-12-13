@@ -239,16 +239,15 @@ export default function PublicPricingPage() {
                   </div>
 
                   <div className="pt-6">
-                    <Link
-                      href="/login"
-                      className={`w-full py-2.5 rounded-lg font-semibold text-xs shadow-xs transition-colors flex items-center justify-center gap-2 cursor-pointer ${
+                    <span
+                      className={`w-full py-2.5 rounded-lg font-semibold text-xs shadow-xs flex items-center justify-center gap-2 ${
                         p.popular
-                          ? "bg-[#1B9A9C] dark:bg-[#2EC4C0] text-white dark:text-[#081220] hover:bg-[#27B5B2]"
-                          : "bg-[#0B1930] hover:bg-[#15294A] text-white"
+                          ? "bg-[#1B9A9C]/15 text-[#1B9A9C] dark:text-[#2EC4C0] border border-[#1B9A9C]/30"
+                          : "bg-[#F3F5F4] dark:bg-[#081220] text-[#5B6B82] dark:text-[#94A3B8] border border-[#E4E8E7] dark:border-[#1E3048]"
                       }`}
                     >
-                      <span>{p.cta} &rarr;</span>
-                    </Link>
+                      <span>Coming Soon</span>
+                    </span>
                   </div>
                 </div>
               );

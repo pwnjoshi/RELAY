@@ -3,19 +3,20 @@
 import React, { useState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { Icons } from "@/components/Icons";
-import { TriggerModal } from "@/components/TriggerModal";
+// import { TriggerModal } from "@/components/TriggerModal";
 import { useCurrency } from "@/lib/currency";
 import { PublicFooter } from "@/components/PublicFooter";
 import { PublicHeader } from "@/components/PublicHeader";
 import { RelayLifecycleRoadmap } from "@/components/RelayLifecycleRoadmap";
-import { ClinicLocation } from "@/lib/types";
+// import { ClinicLocation } from "@/lib/types";
 
 export default function LandingPage() {
   const { formatPrice, currencyConfig } = useCurrency();
-  const [locations, setLocations] = useState<ClinicLocation[]>([]);
-  const [isTriggerModalOpen, setIsTriggerModalOpen] = useState(false);
-  const [currentUser, setCurrentUser] = useState<any>(null);
+  // const [locations, setLocations] = useState<ClinicLocation[]>([]);
+  // const [isTriggerModalOpen, setIsTriggerModalOpen] = useState(false);
+  // const [currentUser, setCurrentUser] = useState<any>(null);
 
+  /* Authentication & live location fetches disabled for Coming Soon pre-launch
   useEffect(() => {
     fetch("/api/auth/session")
       .then((r) => r.json())
@@ -35,6 +36,7 @@ export default function LandingPage() {
       })
       .catch(() => {});
   }, []);
+  */
 
   // Interactive Live Preview State
   const [activeWorkflowTab, setActiveWorkflowTab] = useState<"overflow" | "batch" | "safety">("overflow");
@@ -404,15 +406,15 @@ export default function LandingPage() {
 
   return (
     <div className="min-h-screen bg-[#FAFAF8] dark:bg-[#081220] text-[#0B1930] dark:text-[#F8FAFC] flex flex-col selection:bg-[#1B9A9C]/20 transition-colors">
-      <PublicHeader onOpenTriggerModal={() => setIsTriggerModalOpen(true)} />
+      <PublicHeader />
 
       <main className="flex-1">
         {/* 1. Hero Section */}
         <section className="px-6 sm:px-10 lg:px-16 pt-16 pb-20 max-w-6xl mx-auto flex flex-col items-center text-center">
           {/* Category Eyebrow Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#F3F5F4] dark:bg-[#0E1B2E] border border-[#E4E8E7] dark:border-[#1E3048] text-[#5B6B82] dark:text-[#94A3B8] text-xs font-medium mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#1B9A9C] dark:bg-[#2EC4C0]" />
-            <span>Autonomous Voice Operations for Modern Healthcare & Multi-Location Networks</span>
+          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1B9A9C]/10 border border-[#1B9A9C]/25 text-[#1B9A9C] dark:text-[#2EC4C0] text-xs font-mono font-semibold mb-6">
+            <span className="w-2 h-2 rounded-full bg-[#1B9A9C] dark:bg-[#2EC4C0] animate-pulse" />
+            <span>COMING SOON &bull; Autonomous Voice Operations for Modern Businesses</span>
           </div>
 
           {/* Clean, Powerful Headline */}
@@ -421,43 +423,24 @@ export default function LandingPage() {
           </h1>
 
           <p className="text-base sm:text-lg text-[#5B6B82] dark:text-[#94A3B8] max-w-2xl leading-relaxed mt-5">
-            Relay intercepts missed calls, automates patient recall campaigns, and executes end-to-end phone tasks with sub-second latency and verified EHR/CRM synchronization.
+            Relay is launching soon. Intercept missed calls, automate customer recall campaigns, and execute end-to-end phone tasks with sub-second latency and verified calendar/CRM synchronization.
           </p>
 
           {/* Hero Actions */}
           <div className="flex flex-wrap items-center justify-center gap-3.5 pt-8">
-            <button
-              type="button"
-              onClick={() => setIsTriggerModalOpen(true)}
-              className="flex items-center gap-2 px-6 py-3 rounded-xl bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#15294A] text-white font-semibold text-sm shadow-sm transition-all active:scale-95 cursor-pointer"
-            >
-              <Icons.PhoneCall className="w-4 h-4 text-[#1B9A9C] dark:text-[#081220]" />
-              <span>Test Real Phone Call</span>
-            </button>
-
-            {currentUser ? (
-              <Link
-                href="/dashboard"
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white dark:bg-[#0E1B2E] border border-[#E4E8E7] dark:border-[#1E3048] hover:border-[#1B9A9C] text-[#0B1930] dark:text-[#F8FAFC] font-semibold text-sm transition-all"
-              >
-                <Icons.Activity className="w-4 h-4 text-[#1B9A9C]" />
-                <span>Go to Console &rarr;</span>
-              </Link>
-            ) : (
-              <Link
-                href="/login"
-                className="flex items-center gap-2 px-6 py-3 rounded-xl bg-white dark:bg-[#0E1B2E] border border-[#E4E8E7] dark:border-[#1E3048] hover:border-[#1B9A9C] text-[#0B1930] dark:text-[#F8FAFC] font-semibold text-sm transition-all"
-              >
-                <span>Sign In to Console</span>
-              </Link>
-            )}
-
             <a
               href="#architecture"
-              className="flex items-center gap-2 px-5 py-3 rounded-xl text-[#5B6B82] dark:text-[#94A3B8] hover:text-[#0B1930] dark:hover:text-[#F8FAFC] text-sm font-medium transition-colors"
+              className="flex items-center gap-2 px-6 py-3 rounded-xl bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#15294A] dark:hover:bg-[#27B5B2] text-white font-semibold text-sm shadow-sm transition-all"
             >
               <span>Explore Architecture &darr;</span>
             </a>
+
+            <Link
+              href="/solutions"
+              className="flex items-center gap-2 px-5 py-3 rounded-xl bg-white dark:bg-[#0E1B2E] border border-[#E4E8E7] dark:border-[#1E3048] hover:border-[#1B9A9C] text-[#0B1930] dark:text-[#F8FAFC] text-sm font-semibold transition-colors"
+            >
+              <span>View Solutions &rarr;</span>
+            </Link>
           </div>
 
           {/* Trust Guarantees */}
@@ -741,13 +724,9 @@ export default function LandingPage() {
                 </span>
               </div>
 
-              <button
-                type="button"
-                onClick={() => setIsTriggerModalOpen(true)}
-                className="w-full py-3 rounded-lg bg-[#1B9A9C] hover:bg-[#27B5B2] text-white font-semibold text-xs transition-colors cursor-pointer"
-              >
-                Launch Live Test Call &rarr;
-              </button>
+              <div className="w-full py-3 rounded-lg bg-[#1B9A9C]/20 border border-[#1B9A9C]/40 text-[#2EC4C0] font-mono font-semibold text-xs text-center">
+                Coming Soon &bull; General Availability Launching Shortly
+              </div>
             </div>
           </div>
         </section>
@@ -916,23 +895,26 @@ export default function LandingPage() {
           </div>
         </section>
 
-        {/* 7. Final Call to Action */}
-        <section className="px-6 sm:px-10 lg:px-16 py-16 max-w-4xl mx-auto text-center space-y-6">
+        {/* 7. Coming Soon Banner */}
+        <section className="px-6 sm:px-10 lg:px-16 py-16 max-w-4xl mx-auto text-center">
           <div className="bg-[#0B1930] dark:bg-[#0E1B2E] border border-[#20324A] rounded-2xl p-8 sm:p-12 space-y-5 text-white">
+            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2EC4C0]/15 border border-[#2EC4C0]/30 text-[#2EC4C0] text-[10px] font-mono font-semibold uppercase tracking-wider">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#2EC4C0] animate-pulse" />
+              Coming Soon
+            </span>
             <h3 className="text-2xl sm:text-3xl font-heading font-extrabold tracking-tight">
-              Ready to automate your telephone operations?
+              Autonomous Voice Operations, Launching Soon.
             </h3>
             <p className="text-xs sm:text-sm text-[#94A3B8] max-w-lg mx-auto">
-              Test with a live telephone call to your number in under two minutes, or explore the developer API documentation.
+              Relay is currently finalizing production onboarding. Explore our 7-stage voice architecture and developer documentation ahead of general release.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-              <button
-                type="button"
-                onClick={() => setIsTriggerModalOpen(true)}
-                className="px-6 py-3 rounded-xl bg-[#1B9A9C] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#27B5B2] text-white font-semibold text-xs shadow-sm transition-colors cursor-pointer"
+              <Link
+                href="/how-it-works"
+                className="px-6 py-3 rounded-xl bg-[#1B9A9C] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#27B5B2] text-white font-semibold text-xs shadow-sm transition-colors"
               >
-                Place Live Test Call &rarr;
-              </button>
+                Explore Architecture &rarr;
+              </Link>
               <Link
                 href="/docs"
                 className="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-xs transition-colors"
@@ -945,14 +927,6 @@ export default function LandingPage() {
       </main>
 
       <PublicFooter />
-
-      <TriggerModal
-        isOpen={isTriggerModalOpen}
-        locations={locations}
-        recallList={[]}
-        onClose={() => setIsTriggerModalOpen(false)}
-        onCallLaunched={() => {}}
-      />
     </div>
   );
 }

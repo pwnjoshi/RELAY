@@ -158,22 +158,10 @@ func main() {
 
         <div className="flex items-center gap-3">
           <ThemeToggle />
-          {!mounted || isLoggedIn ? (
-            <Link
-              href="/dashboard"
-              className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0B1930] hover:bg-[#15294A] text-white font-bold text-xs shadow-card transition-all active:scale-95"
-            >
-              <span>Go to Console &rarr;</span>
-            </Link>
-          ) : (
-            <Link
-              href="/login"
-              className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0B1930] hover:bg-[#15294A] text-white font-bold text-xs shadow-card transition-all active:scale-95"
-            >
-              <Icons.Lock className="w-3.5 h-3.5 text-[#1B9A9C]" />
-              <span>Sign In &rarr;</span>
-            </Link>
-          )}
+          <span className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] text-white font-bold text-xs shadow-card">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2EC4C0] dark:bg-[#081220] animate-pulse" />
+            <span>Coming Soon</span>
+          </span>
         </div>
       </header>
 

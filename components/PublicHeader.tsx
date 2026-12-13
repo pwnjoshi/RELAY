@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { RelayLogo } from "./RelayLogo";
@@ -11,42 +11,25 @@ interface PublicHeaderProps {
   onOpenTriggerModal?: () => void;
 }
 
-export function PublicHeader({ onOpenTriggerModal }: PublicHeaderProps) {
+export function PublicHeader({}: PublicHeaderProps) {
   const pathname = usePathname();
-  const [mounted, setMounted] = useState(false);
-  const [isUserAuthenticated, setIsUserAuthenticated] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
+  /* Authentication session check commented out for Coming Soon pre-launch
+  const [isUserAuthenticated, setIsUserAuthenticated] = useState(false);
   useEffect(() => {
-    setMounted(true);
-    
-    // Check local storage session first
-    try {
-      const stored = sessionStorage.getItem("relay_auth_user");
-      if (stored) {
-        const parsed = JSON.parse(stored);
-        if (parsed && parsed.isLoggedIn) {
-          setIsUserAuthenticated(true);
-        }
-      }
-    } catch {}
-
-    // Verify authenticated session with backend API
     fetch("/api/auth/session")
       .then((r) => r.json())
       .then((d) => {
         if (d.ok && d.authenticated && d.user) {
           setIsUserAuthenticated(true);
-          sessionStorage.setItem("relay_auth_user", JSON.stringify({ isLoggedIn: true, name: d.user.name, role: d.user.role }));
         } else {
           setIsUserAuthenticated(false);
-          sessionStorage.removeItem("relay_auth_user");
         }
       })
-      .catch(() => {
-        setIsUserAuthenticated(false);
-      });
+      .catch(() => setIsUserAuthenticated(false));
   }, []);
+  */
 
   const navLinks = [
     { href: "/", label: "Overview" },
@@ -89,33 +72,11 @@ export function PublicHeader({ onOpenTriggerModal }: PublicHeaderProps) {
         <div className="flex items-center gap-3 flex-shrink-0">
           <ThemeToggle />
 
-          {onOpenTriggerModal && (
-            <button
-              type="button"
-              onClick={onOpenTriggerModal}
-              className="hidden sm:inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white dark:bg-[#0E1B2E] border border-[#E4E8E7] dark:border-[#1E3048] hover:border-[#1B9A9C] dark:hover:border-[#2EC4C0] text-xs font-semibold text-[#0B1930] dark:text-[#F8FAFC] transition-colors"
-            >
-              <Icons.PhoneCall className="w-3.5 h-3.5 text-[#1B9A9C] dark:text-[#2EC4C0]" />
-              <span>Test Call</span>
-            </button>
-          )}
-
-          {isUserAuthenticated ? (
-            <Link
-              href="/dashboard"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#15294A] text-white font-semibold text-xs shadow-xs transition-colors"
-            >
-              <span className="w-1.5 h-1.5 rounded-full bg-[#16A34A] animate-pulse" />
-              <span>Console &rarr;</span>
-            </Link>
-          ) : (
-            <Link
-              href="/login"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] hover:bg-[#15294A] text-white font-semibold text-xs shadow-xs transition-colors"
-            >
-              <span>Sign In &rarr;</span>
-            </Link>
-          )}
+          {/* Test Call & Sign In buttons disabled for Coming Soon pre-launch */}
+          <span className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] text-white font-semibold text-xs shadow-xs">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#2EC4C0] dark:bg-[#081220] animate-pulse" />
+            <span>Coming Soon</span>
+          </span>
 
           {/* Mobile hamburger */}
           <button
@@ -142,19 +103,6 @@ export function PublicHeader({ onOpenTriggerModal }: PublicHeaderProps) {
               {link.label}
             </Link>
           ))}
-          {onOpenTriggerModal && (
-            <button
-              type="button"
-              onClick={() => {
-                setMobileMenuOpen(false);
-                onOpenTriggerModal();
-              }}
-              className="w-full text-left px-3 py-2 rounded-lg text-xs font-semibold text-[#1B9A9C] dark:text-[#2EC4C0] hover:bg-[#F3F5F4] dark:hover:bg-[#0E1B2E] flex items-center gap-2"
-            >
-              <Icons.PhoneCall className="w-3.5 h-3.5" />
-              <span>Test Real Voice Call</span>
-            </button>
-          )}
         </div>
       )}
     </header>

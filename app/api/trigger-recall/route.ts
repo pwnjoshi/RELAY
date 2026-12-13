@@ -16,6 +16,16 @@ function getLocations() {
 }
 
 export async function POST(req: Request) {
+  return NextResponse.json(
+    {
+      ok: false,
+      comingSoon: true,
+      error: "Coming Soon: Public test calls are currently disabled."
+    },
+    { status: 403 }
+  );
+
+  /* Live test-call dispatch temporarily disabled for Coming Soon pre-launch
   try {
     const user = await getSessionUser();
     const isUserLoggedIn = Boolean(user);
@@ -174,4 +184,5 @@ export async function POST(req: Request) {
     logger.error("[trigger-recall] Error:", err);
     return NextResponse.json({ ok: false, error: errMsg }, { status: 500 });
   }
+  */
 }

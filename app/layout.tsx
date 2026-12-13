@@ -72,7 +72,8 @@ export const metadata: Metadata = {
   }
 };
 
-import { JudgeTourModal } from "@/components/JudgeTourModal";
+// Demo/Judge tour modal disabled for Coming Soon pre-launch
+// import { JudgeTourModal } from "@/components/JudgeTourModal";
 import { ScrollReset } from "@/components/ScrollReset";
 
 export default function RootLayout({
@@ -119,7 +120,7 @@ export default function RootLayout({
             <ConsoleProvider>
               <ScrollReset />
               {children}
-              <JudgeTourModal />
+              {/* <JudgeTourModal /> */}
             </ConsoleProvider>
           </CurrencyProvider>
         </ThemeProvider>
