@@ -412,9 +412,8 @@ export default function LandingPage() {
         {/* 1. Hero Section */}
         <section className="px-6 sm:px-10 lg:px-16 pt-16 pb-20 max-w-6xl mx-auto flex flex-col items-center text-center">
           {/* Category Eyebrow Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1B9A9C]/10 border border-[#1B9A9C]/25 text-[#1B9A9C] dark:text-[#2EC4C0] text-xs font-mono font-semibold mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#1B9A9C] dark:bg-[#2EC4C0] animate-pulse" />
-            <span>COMING SOON &bull; Autonomous Voice Operations for Modern Businesses</span>
+          <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-[#1B9A9C]/10 border border-[#1B9A9C]/25 text-[#1B9A9C] dark:text-[#2EC4C0] text-xs font-mono font-semibold tracking-wide mb-6">
+            COMING SOON &bull; Autonomous Voice Operations for Modern Businesses
           </div>
 
           {/* Clean, Powerful Headline */}
@@ -463,7 +462,7 @@ export default function LandingPage() {
           <div className="mt-14 w-full max-w-3xl bg-white dark:bg-[#0E1B2E] border border-[#E4E8E7] dark:border-[#1E3048] rounded-2xl p-6 sm:p-8 shadow-sm text-left space-y-6">
             <div className="flex items-center justify-between flex-wrap gap-3 pb-3 border-b border-[#E4E8E7] dark:border-[#1E3048]">
               <div className="flex items-center gap-2.5">
-                <span className={`w-2 h-2 rounded-full ${isPlayingAudio ? "bg-[#16A34A] animate-ping" : "bg-[#1B9A9C] dark:bg-[#2EC4C0]"}`} />
+                <span className={`w-2 h-2 rounded-full ${isPlayingAudio ? "bg-[#16A34A]" : "bg-[#1B9A9C] dark:bg-[#2EC4C0]"}`} />
                 <div>
                   <span className="font-heading font-bold text-xs text-[#0B1930] dark:text-[#F8FAFC] block">
                     {currentDialogue.title}
@@ -555,7 +554,7 @@ export default function LandingPage() {
                   <span
                     key={i}
                     className={`w-0.5 rounded-full transition-all duration-200 ${
-                      isPlayingAudio ? "bg-[#1B9A9C] dark:bg-[#2EC4C0] animate-pulse" : "bg-[#CBD5E1] dark:bg-[#1E3048]"
+                      isPlayingAudio ? "bg-[#1B9A9C] dark:bg-[#2EC4C0]" : "bg-[#CBD5E1] dark:bg-[#1E3048]"
                     }`}
                     style={{ height: isPlayingAudio ? `${h}%` : "25%" }}
                   />
@@ -586,7 +585,7 @@ export default function LandingPage() {
                         </span>
                       </div>
                       {isActive && (
-                        <span className="text-[10px] font-mono text-[#1B9A9C] dark:text-[#2EC4C0] font-semibold animate-pulse">
+                        <span className="text-[10px] font-mono text-[#1B9A9C] dark:text-[#2EC4C0] font-semibold">
                           Speaking Now
                         </span>
                       )}
@@ -898,8 +897,7 @@ export default function LandingPage() {
         {/* 7. Coming Soon Banner */}
         <section className="px-6 sm:px-10 lg:px-16 py-16 max-w-4xl mx-auto text-center">
           <div className="bg-[#0B1930] dark:bg-[#0E1B2E] border border-[#20324A] rounded-2xl p-8 sm:p-12 space-y-5 text-white">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#2EC4C0]/15 border border-[#2EC4C0]/30 text-[#2EC4C0] text-[10px] font-mono font-semibold uppercase tracking-wider">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#2EC4C0] animate-pulse" />
+            <span className="inline-flex items-center px-3.5 py-1 rounded-full bg-[#2EC4C0]/15 border border-[#2EC4C0]/30 text-[#2EC4C0] text-[10px] font-mono font-semibold uppercase tracking-wider">
               Coming Soon
             </span>
             <h3 className="text-2xl sm:text-3xl font-heading font-extrabold tracking-tight">

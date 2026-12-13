@@ -17,8 +17,7 @@ export default function LoginPage() {
           <RelayLogo size="lg" />
         </div>
 
-        <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1B9A9C]/10 border border-[#1B9A9C]/20 text-[#1B9A9C] dark:text-[#2EC4C0] text-[11px] font-mono font-semibold uppercase tracking-wider">
-          <span className="w-1.5 h-1.5 rounded-full bg-[#1B9A9C] dark:bg-[#2EC4C0] animate-pulse" />
+        <span className="inline-flex items-center px-3 py-1 rounded-full bg-[#1B9A9C]/10 border border-[#1B9A9C]/20 text-[#1B9A9C] dark:text-[#2EC4C0] text-[11px] font-mono font-semibold uppercase tracking-wider">
           Coming Soon
         </span>
 

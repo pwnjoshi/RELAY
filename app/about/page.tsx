@@ -78,7 +78,7 @@ export default function AboutPage() {
         <div className="p-6 rounded-2xl bg-[#0B1930] text-[#F8FAFC] border border-[#20324A] flex flex-col sm:flex-row items-center justify-between gap-4 shadow-elevated">
           <div className="space-y-1">
             <span className="text-xs font-mono font-bold text-[#1B9A9C] uppercase">
-              CALL-E Autonomous Telephony Platform
+              Relay by Tech Sangi
             </span>
             <div className="text-lg font-heading font-bold text-white">
               Enterprise Voice Telephony Integration

@@ -36,7 +36,7 @@ export async function proxy(request: NextRequest) {
     (prefix) => pathname === prefix || pathname.startsWith(`${prefix}/`)
   );
 
-  if (isProtected || pathname === "/login") {
+  if (isProtected || pathname === "/login" || pathname === "/pricing" || pathname.startsWith("/pricing/")) {
     return NextResponse.redirect(new URL("/", request.url));
   }
 

@@ -36,7 +36,6 @@ export function PublicHeader({}: PublicHeaderProps) {
     { href: "/solutions", label: "Solutions" },
     { href: "/how-it-works", label: "Architecture" },
     { href: "/security", label: "Security & Privacy" },
-    { href: "/pricing", label: "Pricing" },
     { href: "/docs", label: "Docs" },
   ];
 
@@ -72,10 +71,9 @@ export function PublicHeader({}: PublicHeaderProps) {
         <div className="flex items-center gap-3 flex-shrink-0">
           <ThemeToggle />
 
-          {/* Test Call & Sign In buttons disabled for Coming Soon pre-launch */}
-          <span className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] text-white font-semibold text-xs shadow-xs">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#2EC4C0] dark:bg-[#081220] animate-pulse" />
-            <span>Coming Soon</span>
+          {/* Coming Soon Badge */}
+          <span className="inline-flex items-center px-3.5 py-1.5 rounded-lg bg-[#0B1930] dark:bg-[#2EC4C0] dark:text-[#081220] text-white font-semibold text-xs tracking-wide shadow-xs">
+            Coming Soon
           </span>
 
           {/* Mobile hamburger */}

@@ -24,7 +24,7 @@ export default function NotFound() {
         <div className="max-w-lg w-full bg-white dark:bg-[#10223A] border border-[#E4E8E7] dark:border-[#20324A] rounded-2xl p-8 sm:p-10 shadow-elevated text-center space-y-6">
           <div className="space-y-2">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#F3F5F4] dark:bg-[#081426] border border-[#E4E8E7] dark:border-[#20324A] text-xs font-mono font-bold text-[#1B9A9C]">
-              <span className="w-2 h-2 rounded-full bg-[#E5484D] animate-ping" />
+              <span className="w-2 h-2 rounded-full bg-[#E5484D]" />
               <span>SIP STATUS 404 &bull; ROUTE UNREACHABLE</span>
             </div>
 

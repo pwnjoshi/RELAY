@@ -194,7 +194,7 @@ export function RelayLifecycleRoadmap() {
             disabled={isTransmitting}
             className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-[#0B1930] hover:bg-[#15294A] dark:bg-[#1B9A9C] dark:hover:bg-[#27B5B2] text-white font-bold text-xs shadow-card transition-all active:scale-95 flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
           >
-            <span className={`w-2 h-2 rounded-full ${isTransmitting ? "bg-[#32C4BE] animate-ping" : "bg-[#16A34A]"}`} />
+            <span className={`w-2 h-2 rounded-full ${isTransmitting ? "bg-[#32C4BE]" : "bg-[#16A34A]"}`} />
             <span>{isTransmitting ? `Tracing Node 0${activeStage + 1}...` : "Simulate Pipeline Flow"}</span>
           </button>
         </div>
@@ -319,7 +319,7 @@ export function RelayLifecycleRoadmap() {
                     {/* Pulsing Active Node Beacon */}
                     {isActive && (
                       <span className="absolute -top-1 -right-1 flex h-3.5 w-3.5">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#1B9A9C] opacity-75" />
+                        <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#1B9A9C]" />
                         <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#1B9A9C]" />
                       </span>
                     )}
