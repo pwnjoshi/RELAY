@@ -308,7 +308,7 @@ export function Header({
         {/* Theme Toggle */}
         <ThemeToggle />
 
-        {/* Primary Simulate Call Action */}
+        {/* Simulate Call button disabled for Coming Soon pre-launch
         {onOpenTriggerModal && (
           <button
             type="button"
@@ -320,6 +320,7 @@ export function Header({
             <span className="sm:hidden">Call</span>
           </button>
         )}
+        */}
 
         {/* Clean Unified User & Actions Dropdown Menu */}
         <div className="relative" ref={userRef}>
