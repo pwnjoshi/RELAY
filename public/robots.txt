@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://relay.techsangi.com.np/sitemap.xml

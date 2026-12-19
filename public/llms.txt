@@ -1,0 +1,27 @@
+# Relay
+
+> Relay is an autonomous AI voice operations platform. It answers inbound calls that would otherwise be missed, runs scheduled outbound recall campaigns, and books outcomes into calendars and CRMs. Relay is in pre-launch (coming soon).
+
+## Who it is for
+
+Businesses that lose callers to busy front desks, after-hours lines and manual spreadsheet follow-ups, such as multi-location clinic networks, automotive dealerships and legal practices.
+
+## Key features
+
+- Inbound call intercept over existing business phone trunks (SIP)
+- Multilingual voice in Hindi, Nepali, Spanish and English
+- Automated outbound batch dialing from CSV / Excel uploads
+- Structured CRM and database synchronization
+- Role-based access control and department routing
+- Two-way Google Calendar sync with free/busy privacy masking
+
+## Links
+
+- [Home](https://relay.techsangi.com.np/)
+- [How it works](https://relay.techsangi.com.np/how-it-works)
+- [Solutions](https://relay.techsangi.com.np/solutions)
+- [Security](https://relay.techsangi.com.np/security)
+- [Architecture docs](https://relay.techsangi.com.np/docs)
+- [About](https://relay.techsangi.com.np/about)
+
+Made by Tech Sangi https://techsangi.com.np

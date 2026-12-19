@@ -6,7 +6,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "RELAY — Autonomous Voice Operations Platform",
+    default: "RELAY - Autonomous AI Voice Operations Platform by Tech Sangi",
     template: "%s | RELAY"
   },
   description: "Enterprise autonomous voice operations platform powered by CALL-E. Intercept missed calls, execute scheduled patient recalls, and resolve caller goals with sub-second latency and verified EHR/CRM integration.",
@@ -33,20 +33,20 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://relay.techsangi.com.np",
     siteName: "RELAY Voice Operations",
-    title: "RELAY — Autonomous Voice Operations Platform",
+    title: "RELAY - Autonomous Voice Operations Platform",
     description: "Enterprise voice operations platform that intercepts, understands, and acts on customer calls at scale with zero hold time and multi-branch routing.",
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "RELAY — Autonomous Voice Operations Platform"
+        alt: "RELAY - Autonomous Voice Operations Platform"
       }
     ]
   },
   twitter: {
     card: "summary_large_image",
-    title: "RELAY — Autonomous Voice Operations Platform",
+    title: "RELAY - Autonomous Voice Operations Platform",
     description: "Every call reaches the right outcome. Zero hold times, multilingual voice AI, and automated batch dialing on CALL-E.",
     images: ["/og-image.png"],
     creator: "@RelayVoiceOps"
@@ -86,12 +86,13 @@ export default function RootLayout({
     "@type": "SoftwareApplication",
     "name": "RELAY Voice Operations",
     "applicationCategory": "BusinessApplication",
-    "operatingSystem": "Web, Cloud Telephony",
+    "operatingSystem": "Web",
     "description": "Enterprise autonomous voice operations platform for inbound call overflow, multilingual conversational AI, and scheduled outreach campaigns on CALL-E.",
-    "offers": {
-      "@type": "Offer",
-      "price": "299.00",
-      "priceCurrency": "USD"
+    "url": "https://relay.techsangi.com.np",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Tech Sangi",
+      "url": "https://techsangi.com.np"
     },
     "featureList": [
       "Sub-second Inbound SIP Intercept",
