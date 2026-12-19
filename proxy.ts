@@ -102,6 +102,6 @@ export const config = {
      * - favicon.ico, icon.png (favicons)
      * - public files (images, audio, fonts, etc.)
      */
-    "/((?!_next/static|_next/image|favicon.ico|icon.png|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp3|wav|ogg)$).*)",
+    "/((?!_next/static|_next/image|favicon.ico|icon.png|robots.txt|sitemap.xml|llms.txt|.*\\.(?:svg|png|jpg|jpeg|gif|webp|mp3|wav|ogg)$).*)",
   ],
 };
